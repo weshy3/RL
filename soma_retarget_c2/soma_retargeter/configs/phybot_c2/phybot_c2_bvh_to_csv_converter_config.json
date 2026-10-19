@@ -1,0 +1,9 @@
+{
+    "import_folder": "/home/ubuntu/BYF_banlance/Dataset/recovery/bvh",
+    "export_folder": "/home/ubuntu/BYF_banlance/Dataset/recovery/csv",
+    "batch_size": 100,
+    "retargeter": "Newton",
+    "retarget_source": "soma",
+    "retarget_target": "phybot_c2",
+    "retarget_source_facing_direction": "Mujoco"
+}

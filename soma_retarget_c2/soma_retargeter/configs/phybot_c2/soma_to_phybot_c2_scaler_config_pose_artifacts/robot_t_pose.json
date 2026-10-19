@@ -1,0 +1,30 @@
+{
+  "pose_name": "phybot_c2_t_pose",
+  "description": "phybot_c2 T-pose. Use radians for every movable joint.",
+  "units": "radians",
+  "joint_positions_rad": {
+    "left_hip_pitch": -0.24,
+    "left_hip_roll": 0.026,
+    "left_hip_yaw": 0.012,
+    "left_knee": 0.51,
+    "left_ankle_pitch": -0.28,
+    "left_ankle_roll": 0.0,
+    "right_hip_pitch": -0.24,
+    "right_hip_roll": 0.026,
+    "right_hip_yaw": 0.012,
+    "right_knee": 0.51,
+    "right_ankle_pitch": -0.28,
+    "right_ankle_roll": 0.0,
+    "waist_yaw": 0.0,
+    "neck_yaw": 0.0,
+    "neck_pitch": 0.0,
+    "left_shoulder_pitch": 0.0,
+    "left_shoulder_roll": 1.5,
+    "left_shoulder_yaw": -0.1,
+    "left_elbow_pitch": 0.0,
+    "right_shoulder_pitch": 0.0,
+    "right_shoulder_roll": -1.5,
+    "right_shoulder_yaw": 0.0,
+    "right_elbow_pitch": 0.0
+  }
+}

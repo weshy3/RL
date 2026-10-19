@@ -1,0 +1,16 @@
+{
+    "ik_map": {
+        "Hips": "base_link",
+        "Chest": "torso",
+        "LeftArm": "left_shoulder_roll",
+        "LeftForeArm": "left_elbow_pitch",
+        "RightArm": "right_shoulder_roll",
+        "RightForeArm": "right_elbow_pitch",
+        "LeftLeg": "left_hip_roll",
+        "LeftShin": "left_knee",
+        "LeftFoot": "left_ankle_roll",
+        "RightLeg": "right_hip_roll",
+        "RightShin": "right_knee",
+        "RightFoot": "right_ankle_roll"
+    }
+}
