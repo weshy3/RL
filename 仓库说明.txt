@@ -1,0 +1,4 @@
+**主要训练仓库—Phybot_Lab：基于isaaclab2.1.0仿真平台，已经嵌入动易phybot_C2机器人，已经实现walk行走训练（保留了训练数据集，使用的是AMP算法）。仓库中还有run任务和搭载sensor的基础代码，目前没有探索实现。具体配环境和仓库解读看README
+
+**数据集处理仓库—soma_retarget_c2：用于重定向生成AMP专家数据集，已经嵌入动易phybot_C2机器人,具体配环境和仓库使用指南看README。
+我用的公开数据集网址：https://huggingface.co/datasets/bones-studio/seed/blob/main/soma_uniform.tar.gz  数据库很大，下载需要一点时间。
